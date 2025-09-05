@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3D Jumping Ball — Endless Runner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <span class="dot"></span>
+            <h1>3D Jumping Ball</h1>
+        </div>
+        <nav class="actions">
+            <button id="btnRestart" class="btn">Restart</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h2>How to Play</h2>
+            <ul class="howto">
+                <li><strong>Desktop:</strong> Press <kbd>↑</kbd> (Up Arrow) to jump.</li>
+                <li><strong>Phone/Tablet:</strong> Tap anywhere to jump.</li>
+                <li>Avoid the 3D trees. The pace increases as your score goes up.</li>
+                <li>Survive as long as you can — good luck!</li>
+            </ul>
+            <div class="author">
+                <p>
+                    heyy this is the creator of this game<br />
+                    this is the simple game i made to kill the boring time i hope you will like it.. if you have any
+                    personal wish please do contact me through email ... have a wonder full day player..
+                </p>
+                <p><strong>Author:</strong> <span class="accent">PRIYANSHU</span> —
+                    <a href="mailto:showlittlemercy@gmail.com">showlittlemercy@gmail.com</a>
+                </p>
+            </div>
+        </section>
+
+        <section class="stage">
+            <canvas id="game"></canvas>
+            <div class="hud">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="status" id="status">Running…</div>
+            </div>
+            <div id="tapHint" class="tap-hint">Tap to Jump</div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> PRIYANSHU — <a
+                href="mailto:showlittlemercy@gmail.com">showlittlemercy@gmail.com</a></p>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
